@@ -1,5 +1,4 @@
 import type {Metadata} from 'next';
-import type {ReactNode} from 'react';
 
 import './globals.css';
 
@@ -8,7 +7,7 @@ export const metadata: Metadata = {
   description: 'Built with EzyStudio',
 };
 
-export default function RootLayout({children}: {children: ReactNode}) {
+export default function RootLayout({children}: LayoutProps<'/'>) {
   return (
     <html lang="en">
       <body>{children}</body>
