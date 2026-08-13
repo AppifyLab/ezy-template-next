@@ -1,0 +1,9 @@
+{
+  "name": "Next.js",
+  "description": "A full Next.js app (App Router). Server components, routing and static generation out of the box.",
+  "framework": "next-opennext",
+  "install": "npm install --no-audit --no-fund",
+  "dev": "npm run dev",
+  "port": 3000,
+  "e2bTemplate": "ezy-next-2g"
+}
