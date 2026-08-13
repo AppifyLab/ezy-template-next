@@ -4,7 +4,7 @@ export default function Home() {
       <span className="badge">Next.js</span>
       <h1>Your site starts here</h1>
       <p>
-        Edit <code>app/page.jsx</code> and watch the Preview update instantly.
+        Edit <code>app/page.tsx</code> and watch the Preview update instantly.
         When it looks right, Go Live.
       </p>
       <div className="actions">
